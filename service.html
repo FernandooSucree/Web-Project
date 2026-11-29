@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+        <link rel="icon" type="image/png" href="./images/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sercice</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        i{
+        color: #e59c35;
+        font-size: 25px;
+        }
+        h1{
+            font-weight: bold;
+            color: white;
+        }
+        p{
+            color: white;
+        }
+        h2{
+            color: white;
+            font-weight: bold;
+        }
+
+
+
+
+
+
+
+               .div2{
+         background-color: #2A3527;
+         padding: 30px;
+         border-radius: 30px;
+         padding: 40px;
+         margin-top: 40px;
+         display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+       }
+       .div3{
+        margin-top: 40px;
+       }
+       .lien{
+        padding: 20px;
+        color: white;
+        border: 1px solid white;
+        border-radius: 30px;
+        transition: all 0.3s;
+       }
+
+       .lien:hover{
+        background-color: #e59c35;
+        color: #2A3527;
+        border : none;
+       }
+       .lien:active{
+        opacity: 0.3;
+       }
+       .link{
+        color:#e59c35 ;
+       }
+       .div1{
+        background-color: #2A3527;
+        padding: 30px;
+        border-radius: 30px;
+        display: inline-block;
+        width: 350px;
+        margin: 10px;
+       }
+       .div5{
+        background-color: #2A3527;
+         padding: 30px;
+         border-radius: 30px;
+         padding: 40px;
+         margin-top: 15px;
+
+       }
+       .div5 {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: flex-start;
+}
+
+.div4 {
+    display: flex;
+    flex-direction: column;
+}
+    </style>
+</head>
+<body>
+ <header class="main-header">
+
+    <div class="header-brand">
+        <img src="./images/logo.png" alt="logo_resto" class="header-logo">
+        <h1 class="header-title">Dar Zitouna</h1>
+    </div>
+
+    <nav class="header-nav">
+        <ul class="header-menu">
+
+            <li class="header-item">
+                <a href="index.html" class="header-link">Accueil</a>
+            </li>
+
+            <li class="header-item">
+                <a href="propos.html" class="header-link">À propos</a>
+            </li>
+
+            <li class="header-item header-dropdown">
+                <a href="service.html" class="header-link">Services</a>
+
+                <ul class="header-submenu">
+                    <li><a href="#1" class="header-sublink">Sur place</a></li>
+                    <li><a href="#2" class="header-sublink">À emporter</a></li>
+                    <li><a href="#3" class="header-sublink">Livraison à domicile</a></li>
+                    <li><a href="#4" class="header-sublink">Traiteur & événements</a></li>
+                    <li><a href="#5" class="header-sublink">Privatisation de salle</a></li>
+                    <li><a href="#6" class="header-sublink">Cartes cadeaux</a></li>
+                </ul>
+            </li>
+
+            <li class="header-item">
+                <a href="portfolio.html" class="header-link">Menu</a>
+            </li>
+
+            <li class="header-item">
+                <a href="Temoignages.html" class="header-link">Témoignages</a>
+            </li>
+
+            <li class="header-item">
+                <a href="blog.html" class="header-link">Blog</a>
+            </li>
+
+            <li class="header-item">
+                <a href="contact.html" class="header-link">Contact</a>
+            </li>
+
+        </ul>
+    </nav>
+
+</header>
+    <main>
+        <section>
+            <i>Ce que nous proposons</i>
+            <h1>Nos Services</h1>
+            <p>Que vous veniez en famille, commander a la maison ou organiser evenements, nous avons la formule qu'il vous faut.</p>
+        </section>
+
+        <section style="margin-top: 50px;">
+            <div class="div1" id="1">
+                <img src="./images/sur-place.svg" alt="sur place">
+                <h2>Sur place</h2>
+                <p>Deguster nos plat dans une salle chalereuse, comme a la maison.</p><br>
+                <a href="#" class="link">En savoir plus &rarr;</a>
+            </div>
+
+
+            <div class="div1" id="2">
+                <img src="./images/a-emporter.svg" alt="emporter">
+                <h2>A emporter</h2>
+                <p>Commandez a l'avance et récupérez vos plats chauds au restaurant.</p><br>
+                <a href="#" class="link">En savoir plus &rarr;</a>
+
+            </div>
+
+            <div class="div1" id="3">
+                <img src="./images/livraison-a-domicile.svg" alt="domicile">
+                <h2>Laivrasion a domicile</h2>
+                <p>Nos recette livrées chez vous, dans toutes la zone de laivraison.</p><br>
+                <a href="#" class="link">En savoir plus &rarr;</a>
+            </div>
+
+            <div class="div1" id="4">
+                <img src="./images/traiteur-evenements.svg" alt="evenement">
+                <h2>Traireur & événements</h2>
+                <p>Mariages, fetes, repas d'entreprise : on s'occupe de tout.</p><br>
+                <a href="#" class="link">En savoir plus &rarr;</a>
+            </div>
+
+                <div class="div1" id="5">
+                <img src="./images/cartes-cadeaux.svg" alt="cadeaux">
+                <h2>Cartes cadeaux</h2>
+                <p>Offrez un moment de saveurs authetiques a vos proches.</p><br>
+                <a href="#" class="link">En savoir plus &rarr;</a>
+            </div>
+
+                <div class="div1" id="6">
+                <img src="./images/privatisation-de-salle.svg" alt="privatisation">
+                <h2>Privatisation de salle</h2>
+                <p>Reservez notre espace pour vos occupation spéciales en petit comité.</p><br>
+                <a href="#" class="link">En savoir plus &rarr;</a>
+            </div>
+
+        </section>
+        <h1 style="margin-top: 50px; margin-left: 75px;">Info pratiques</h1>
+        <section class="div5">
+            
+            <div class="div4">
+                <p style="color: #e59c35;">Horaires</p><br>
+                <p>Tous les jours</p>
+                <p>12h00 - 23h00</p>
+            </div>
+            <div class="div4">
+                <p style="color: #e59c35;">Reservation & commandes</p><br>
+                <p>+216 55 888 955</p>
+            </div>
+
+            <div class="div4">
+                <p style="color: #e59c35;">Adresse</p><br>
+                <p>[Rue Mansour]</p>
+                <p>Tunis</p>
+            </div>
+            
+
+
+
+
+        </section>
+
+
+
+        
+
+
+                <section class="div2">
+            <div >
+            <h2 style="font-weight: bold; color: white;">Une question sur nos sercice ?</h2>
+            <p style="font-size: 15px; margin-top: 10px; ">Contactez-nous, nous vous repondons avec plaisir.</p>
+            </div>
+            <div class="div3">
+                <a href="contact.html" class="lien">Reserver une table</a>
+                <a href="contact.html" class="lien">Nous contacter</a>
+            </div>
+
+
+        </section>
+
+
+
+    </main>
+
+
+
+
+    <footer>
+  <hr class="separator">
+  <p>&copy; 2026 Dar Zitouna — Tous droits réservés</p>
+</footer>
+    
+</body>
+</html>

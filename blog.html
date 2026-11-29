@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="icon" type="image/png" href="./images/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        
+        .div2{
+         background-color: #2A3527;
+         padding: 30px;
+         border-radius: 30px;
+         padding: 40px;
+         margin-top: 40px;
+         display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+       }
+              .lien{
+        padding: 20px;
+        color: white;
+        border: 1px solid white;
+        border-radius: 30px;
+        transition: all 0.3s;
+       }
+            .lien:hover{
+        background-color: #e59c35;
+        color: #2A3527;
+        border : none;
+       }
+       .lien:active{
+        opacity: 0.3;
+       }    
+       p .h{
+        color: white;
+       }
+       i{
+            color: #e59c35;
+        font-size: 25px;
+
+        }
+        .h{
+            font-weight: bold;
+            color: white;
+        }
+          .card {
+            background-color: #293629;
+            border: 1px solid #3d4a38;
+            border-radius: 13px;
+            overflow: hidden;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #d99b32;
+        }
+
+        .card-img-top {
+            height: 125px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 12px;
+            position: relative;
+        }
+
+
+
+        .date {
+            font-size: 9px;
+            color: #aab4a3;
+            margin-bottom: 8px;
+        }
+
+        .card-title {
+            color: #e9ede3;
+            font-weight: bold;
+            margin-bottom: 7px;
+        }
+
+        .card-text {
+            color: #b5c0ae;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .lire {
+            color: #e9a332;
+            text-decoration: none;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .lire:hover {
+            color: #ffc45b;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    
+<header class="main-header">
+
+    <div class="header-brand">
+        <img src="./images/logo.png" alt="logo_resto" class="header-logo">
+        <h1 class="header-title">Dar Zitouna</h1>
+    </div>
+
+    <nav class="header-nav">
+        <ul class="header-menu">
+
+            <li class="header-item">
+                <a href="index.html" class="header-link">Accueil</a>
+            </li>
+
+            <li class="header-item">
+                <a href="propos.html" class="header-link">À propos</a>
+            </li>
+
+            <li class="header-item header-dropdown">
+                <a href="service.html" class="header-link">Services</a>
+
+                <ul class="header-submenu">
+                    <li><a href="#1" class="header-sublink">Sur place</a></li>
+                    <li><a href="#2" class="header-sublink">À emporter</a></li>
+                    <li><a href="#3" class="header-sublink">Livraison à domicile</a></li>
+                    <li><a href="#4" class="header-sublink">Traiteur & événements</a></li>
+                    <li><a href="#5" class="header-sublink">Privatisation de salle</a></li>
+                    <li><a href="#6" class="header-sublink">Cartes cadeaux</a></li>
+                </ul>
+            </li>
+
+            <li class="header-item">
+                <a href="portfolio.html" class="header-link">Menu</a>
+            </li>
+
+            <li class="header-item">
+                <a href="Temoignages.html" class="header-link">Témoignages</a>
+            </li>
+
+            <li class="header-item">
+                <a href="blog.html" class="header-link">Blog</a>
+            </li>
+
+            <li class="header-item">
+                <a href="contact.html" class="header-link">Contact</a>
+            </li>
+
+        </ul>
+    </nav>
+
+</header>
+
+    <section>
+        <i>Recettes, traditions & coulisses</i>
+        <h1 class="h">Notre blog</h1>
+        <p style="color: white;">Histoires de plats, conseiles de cuisine et actualités de la maison : de quoi se mettre en appétit avant de venir a table.</p>
+    </section><br><br>
+    <section >
+        <div class="container">
+    <div class="row g-3">
+
+        <!-- Carte 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <img src="./images/couscous-royal.png"
+                     class="card-img-top" alt="Couscous">
+
+                <div class="card-body">
+
+                    <p class="date">8 nov. 2026 · 5 min de lecture</p>
+
+                    <h5 class="card-title">
+                        Couscous : l'histoire d'un plat, mille recettes
+                    </h5>
+
+                    <p class="card-text">
+                        Du Maghreb à votre table, retour sur les origines
+                        du couscous et sur la semoule roulée à la main.
+                    </p>
+
+                    <a href="#" class="lire">Lire l'article &#8594;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <img src="./images/brik-a-l-oeuf.png"
+                     class="card-img-top" alt="Brik">
+
+                <div class="card-body">
+
+                    <p class="date">29 oct. 2026 · 4 min de lecture</p>
+
+                    <h5 class="card-title">
+                        Le secret d'un brik croustillant à cœur sûr
+                    </h5>
+
+                    <p class="card-text p">
+                        Feuille de malsouka, œuf coulant, bonne température
+                        de friture : nos conseils pour réussir ce classique.
+                    </p>
+
+                    <a href="#" class="lire">Lire l'article &#8594;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <img src="./images/soiree-de-mariage.png"
+                     class="card-img-top" alt="Evenement">
+
+                <div class="card-body">
+                    <p class="date">15 oct. 2026 · 6 min de lecture</p>
+
+                    <h5 class="card-title">
+                        Bien choisir le menu de son mariage
+                    </h5>
+
+                    <p class="card-text p">
+                        Entrées, plats, desserts : comment composer
+                        un buffet généreux qui plaît à tous vos invités.
+                    </p>
+
+                    <a href="#" class="lire">Lire l'article &#8594;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <img src="./images/salade-mechouia.png"
+                     class="card-img-top" alt="Mechouia">
+
+                <div class="card-body">
+                    <p class="date">2 oct. 2026 · 3 min de lecture</p>
+
+                    <h5 class="card-title">
+                        La méchouia, l'art du feu de bois
+                    </h5>
+
+                    <p class="card-text p">
+                        Piments et tomates grillés puis écrasés à la main :
+                        la salade qui a le goût de l'été tunisien.
+                    </p>
+
+                    <a href="#" class="lire">Lire l'article &#8594;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <img src="./images/makroud-au-miel.png"
+                     class="card-img-top" alt="Makroud">
+
+                <div class="card-body">
+                    <p class="date">18 sept. 2026 · 4 min de lecture</p>
+
+                    <h5 class="card-title">
+                        Makroud : la douceur des jours de fête
+                    </h5>
+
+                    <p class="card-text p">
+                        Semoule, dattes et miel : tout savoir sur
+                        ce gâteau traditionnel que l'on prépare en famille.
+                    </p>
+
+                    <a href="#" class="lire">Lire l'article &#8594;</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <img src="./images/ buffet-fete-familiale.png"
+                     class="card-img-top" alt="Buffet">
+
+                <div class="card-body">
+                    <p class="date">4 sept. 2026 · 5 min de lecture</p>
+
+                    <h5 class="card-title">
+                        Organiser un buffet de fête familiale
+                    </h5>
+
+                    <p class="card-text">
+                        Quantités, disposition, timing : nos astuces
+                        pour un repas de fête sans stress.
+                    </p>
+
+                    <a href="#" class="lire">Lire l'article &#8594;</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+
+
+    </section>
+
+
+
+
+
+        <section class="div2">
+            <div >
+            <h2 style="font-weight: bold; color: white;">Recever nos recettes et nos actualités</h2>
+            <p style="font-size: 15px; margin-top: 10px; ">Un e-mail par mois, sans spam. Désabonnement en un clic.</p>
+            </div>
+            <div class="div3">
+                <a href="contact.html" class="lien">Votre adresse e-mail</a>
+                <a href="contact.html" class="lien">S'abonner</a>
+            </div>
+
+
+        </section>
+<footer>
+  <hr class="separator">
+  <p>&copy; 2026 Dar Zitouna — Tous droits réservés</p>
+</footer>
+    
+</body>
+</html>

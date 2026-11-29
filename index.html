@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="./images/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Restorant</title>
+    <style>
+        main{
+    margin-left:43px ;
+}
+h3{
+    color: #e59c35;
+    font-family: 'Brush Script MT', 'Lucida Handwriting', cursive;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+p, h2{
+    color: white;
+
+}
+h2{
+    font-weight: bold;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+main {
+    width: 100%;
+}
+
+/* Section principale */
+.ho {
+    width: 90%;
+    margin: 50px auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.content {
+    flex: 1;
+}
+
+.content h3 {
+    font-size: 24px;
+}
+
+.content h2 {
+    font-size: 38px;
+    line-height: 1.4;
+}
+
+.content p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.ho img {
+    width: 45%;
+    max-width: 550px;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Buttons */
+.bt {
+    width: 90%;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.bt1 {
+    padding: 13px 25px;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .ho {
+        gap: 25px;
+    }
+
+    .content h2 {
+        font-size: 30px;
+    }
+
+    .ho img {
+        width: 45%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .ho {
+        flex-direction: column;
+        text-align: center;
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .content h2 {
+        font-size: 26px;
+    }
+
+    .content h3 {
+        font-size: 21px;
+    }
+
+    .content p {
+        font-size: 15px;
+    }
+
+    .ho img {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .bt {
+        justify-content: center;
+        gap: 12px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .content h2 {
+        font-size: 22px;
+    }
+
+    .content h3 {
+        font-size: 18px;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+    .bt {
+        flex-direction: column;
+        width: 85%;
+    }
+
+    .bt1 {
+        width: 100%;
+        padding: 12px;
+    }
+}
+    </style>
+</head>
+<body>
+
+
+
+
+<header class="main-header">
+
+    <div class="header-brand">
+        <img src="./images/logo.png" alt="logo_resto" class="header-logo">
+        <h1 class="header-title">Dar Zitouna</h1>
+    </div>
+
+    <nav class="header-nav">
+        <ul class="header-menu">
+
+            <li class="header-item">
+                <a href="index.html" class="header-link">Accueil</a>
+            </li>
+
+            <li class="header-item">
+                <a href="propos.html" class="header-link">À propos</a>
+            </li>
+
+            <li class="header-item header-dropdown">
+                <a href="service.html" class="header-link">Services</a>
+
+                <ul class="header-submenu">
+                    <li><a href="#1" class="header-sublink">Sur place</a></li>
+                    <li><a href="#2" class="header-sublink">À emporter</a></li>
+                    <li><a href="#3" class="header-sublink">Livraison à domicile</a></li>
+                    <li><a href="#4" class="header-sublink">Traiteur & événements</a></li>
+                    <li><a href="#5" class="header-sublink">Privatisation de salle</a></li>
+                    <li><a href="#6" class="header-sublink">Cartes cadeaux</a></li>
+                </ul>
+            </li>
+
+            <li class="header-item">
+                <a href="portfolio.html" class="header-link">Menu</a>
+            </li>
+
+            <li class="header-item">
+                <a href="Temoignages.html" class="header-link">Témoignages</a>
+            </li>
+
+            <li class="header-item">
+                <a href="blog.html" class="header-link">Blog</a>
+            </li>
+
+            <li class="header-item">
+                <a href="contact.html" class="header-link">Contact</a>
+            </li>
+
+        </ul>
+    </nav>
+
+</header>
+
+
+    
+
+
+    <main>
+
+
+
+    <section class="ho">
+
+    <div class="content">
+        <h3>Saveurs Authentiques</h3>
+
+        <h2>
+            Chaque plat raconte une histoire,
+            chaque repas devient un souvenir !
+        </h2>
+
+        <p>
+            Bienvenue chez nous, où chaque recette est préparée
+            avec amour, comme à la maison.
+        </p>
+    </div>
+
+    <img src="./images/1.png" alt="Plat du restaurant">
+
+</section>
+
+<section class="bt">
+    <a href="contact.html" class="bt1 b">Reserver une table</a>
+    <a href="portfolio.html" class="bt1">Voir le menu</a>
+</section>
+    </main>
+
+
+
+<footer>
+  <hr class="separator">
+  <p>&copy; 2026 Dar Zitouna — Tous droits réservés</p>
+</footer>
+</body>
+</html>

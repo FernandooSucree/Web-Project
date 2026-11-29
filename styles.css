@@ -1,0 +1,303 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    background-color: #20281E;
+}
+
+
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 60px;
+    color: white;
+}
+
+a{
+    color: white;
+}
+
+nav > ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+}
+
+nav > ul > li {
+    position: relative;
+}
+
+
+
+nav ul li ul li a {
+    display: block;
+    padding: 10px;
+    color: white;
+}
+
+nav ul li ul li a:hover {
+    background-color: #6C7A89;
+}
+
+
+
+
+.ho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    gap: 30px;
+}
+
+
+p{
+    font-size: 20px;
+}
+
+.content {
+    flex: 1;
+}
+
+.hero img {
+    width: 400px;
+    height: auto;
+}
+.b{
+    margin-right: 10px;
+}
+.bt{
+    margin-left: 55px;
+    margin-bottom: 55px;
+}
+.bt1{
+    padding: 15px;
+    border: 1px solid white;
+    border-radius: 30px;
+    transition: all 0.3s;
+    
+}
+.bt1:hover{
+    background-color: #e59c35;
+    color:#20281E ;
+    border: none  ;
+}
+.bt1:active{
+    opacity: 0.2;
+}
+
+footer {
+  text-align: center; 
+  padding: 20px;
+}
+
+.separator {
+  border: none;
+  border-top: 1px solid white; 
+  margin-bottom: 15px; 
+}
+
+footer p {
+  font-size: 15px; 
+  color: white  ;  
+  margin-bottom: 30px;
+}
+
+
+
+section{
+    margin-left: 90px;
+}
+
+
+
+
+.main-header {
+    width: 100%;
+    min-height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #20281E;
+    position: relative;
+    z-index: 1000;
+}
+
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    
+}
+
+.header-logo {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.header-title {
+    color: white;
+    font-size: 28px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+
+.header-nav {
+    padding: 0;
+}
+
+.header-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-item {
+    position: relative;
+}
+
+.header-link {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 0;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.header-link:hover {
+    color: #e59c35;
+}
+
+
+.header-submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    background-color: #2A3527;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.header-dropdown:hover .header-submenu {
+    display: block;
+}
+
+.header-sublink {
+    display: block;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.header-sublink:hover {
+    background-color: #e59c35;
+    color: #20281E;
+}
+
+
+@media (max-width: 1100px) {
+    .main-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .header-brand {
+        padding: 0;
+    }
+
+    .header-nav {
+        width: 100%;
+    }
+
+    .header-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-header {
+        padding: 15px;
+    }
+
+    .header-menu {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .header-submenu {
+        position: static;
+    }
+
+    .header-dropdown:hover .header-submenu {
+        display: block;
+    }
+}
+
+
+
+footer {
+    width: 100%;
+    padding: 20px 15px;
+    text-align: center;
+}
+
+.separator {
+    width: 90%;
+    margin: 0 auto 20px;
+    border: none;
+    border-top: 1px solid #888;
+}
+
+footer p {
+    font-size: 16px;
+    margin: 0;
+}
+
+
+@media (max-width: 768px) {
+    footer p {
+        font-size: 14px;
+    }
+
+    .separator {
+        width: 95%;
+    }
+}
+
+@media (max-width: 480px) {
+    footer {
+        padding: 15px 10px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}

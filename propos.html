@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="./images/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Propos</title>
+    <style>
+
+/* =========================
+   MAIN
+========================= */
+
+main {
+    width: 100%;
+    overflow: hidden;
+}
+
+main section {
+    width: 90%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* 
+   NOTRE HISTOIRE
+ */
+
+main section:first-child {
+    padding: 40px 0;
+}
+
+main section:first-child i {
+    font-size: 18px;
+}
+
+main section:first-child h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+main section:first-child p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* =========================
+   UNE HISTOIRE DE FAMILLE
+========================= */
+
+main section:nth-child(2) {
+    margin-top: 80px;
+}
+
+main section:nth-child(2) h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+main section:nth-child(2) p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =========================
+   NOTRE EQUIPE
+========================= */
+
+main section:nth-child(3) {
+    margin-top: 80px;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+main section:nth-child(3) > i,
+main section:nth-child(3) > h2 {
+    width: 100%;
+}
+
+main section:nth-child(3) > i {
+    font-size: 18px;
+}
+
+main section:nth-child(3) > h2 {
+    font-size: 32px;
+    margin: 0 0 20px;
+}
+
+.div1 {
+    display: block;
+    width: 30%;
+    min-width: 0;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: left;
+    height: 300px;
+}
+
+.chef {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.div1 p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* =========================
+   RESERVATION
+========================= */
+
+.div2 {
+    margin-top: 80px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.div2 h2 {
+    font-size: 26px;
+}
+
+.div3 {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.lien {
+    display: inline-block;
+    padding: 13px 22px;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media screen and (max-width: 992px) {
+
+    main section:first-child h1 {
+        font-size: 32px;
+    }
+
+    .div1 {
+        width: 45%;
+    }
+
+    .chef {
+        height: 240px;
+    }
+
+    .div2 {
+        padding: 25px;
+    }
+
+    .div2 h2 {
+        font-size: 22px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    main section {
+        width: 90%;
+    }
+
+    main section:first-child {
+        padding: 25px 0;
+    }
+
+    main section:first-child h1 {
+        font-size: 28px;
+    }
+
+    main section:first-child p {
+        font-size: 15px;
+    }
+
+    main section:nth-child(2) {
+        margin-top: 45px !important;
+    }
+
+    main section:nth-child(2) h3 {
+        font-size: 23px;
+    }
+
+    main section:nth-child(2) p {
+        font-size: 14px;
+    }
+
+    /* Notre equipe */
+
+    main section:nth-child(3) {
+        margin-top: 45px !important;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main section:nth-child(3) > i,
+    main section:nth-child(3) > h2 {
+        width: 100%;
+        text-align: center;
+    }
+
+    main section:nth-child(3) > h2 {
+        font-size: 27px;
+    }
+
+    .div1 {
+        display: block;
+        width: 100%;
+        max-width: 400px;
+        margin: 15px auto;
+        padding: 10px;
+    }
+
+    .chef {
+        display: block;
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    /* Reservation */
+
+    .div2 {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 50px;
+        padding: 25px 15px;
+    }
+
+    .div2 h2 {
+        font-size: 22px;
+    }
+
+    .div3 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .lien {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media screen and (max-width: 480px) {
+
+    main section:first-child h1 {
+        font-size: 24px;
+    }
+
+    main section:first-child p {
+        font-size: 14px;
+    }
+
+    main section:nth-child(2) h3 {
+        font-size: 20px;
+    }
+
+    main section:nth-child(3) > h2 {
+        font-size: 24px;
+    }
+
+    .div1 {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .chef {
+        height: 230px;
+    }
+
+    .div2 {
+        padding: 20px 10px;
+    }
+
+    .div2 h2 {
+        font-size: 19px;
+    }
+
+    .lien {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+/* DESIGN ORIGINAL */
+
+.chef {
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 15px;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border: 1px solid #e59c35;
+}
+
+i {
+    color: #e59c35;
+    font-size: 25px;
+}
+
+h3, h1, h2, p {
+    color: white;
+}
+
+/* CARDS */
+
+.div1 {
+    display: inline-block;
+    background-color: #2A3527;
+    margin: 25px 10px;
+    width: 300px;
+    padding: 40px;
+    vertical-align: top;
+    border-radius: 30px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+/* RESERVATION */
+
+.div2 {
+    background-color: #2A3527;
+    padding: 40px;
+    border-radius: 30px;
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.div3 {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.lien {
+    display: inline-block;
+    padding: 20px;
+    color: white;
+    border: 1px solid white;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.lien:hover {
+    background-color: #e59c35;
+    color: #2A3527;
+    border: 1px solid #e59c35;
+}
+
+.lien:active {
+    opacity: 0.3;
+}
+
+/* MAIN */
+
+main {
+    width: 100%;
+    overflow: hidden;
+}
+
+main section {
+    width: 90%;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* NOTRE HISTOIRE */
+
+main section:first-child {
+    padding: 40px 0;
+}
+
+main section:first-child h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+main section:first-child p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* HISTOIRE DE FAMILLE */
+
+main section:nth-child(2) {
+    margin-top: 80px;
+}
+
+main section:nth-child(2) h3 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+main section:nth-child(2) p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* NOTRE EQUIPE */
+
+main section:nth-child(3) {
+    margin-top: 80px;
+    text-align: center;
+}
+
+main section:nth-child(3) > i {
+    font-size: 18px;
+}
+
+main section:nth-child(3) > h2 {
+    font-size: 32px;
+    margin: 15px 0 30px;
+}
+
+/* RESERVATION */
+
+.div2 {
+    margin-top: 80px;
+}
+
+/* TABLET */
+
+@media screen and (max-width: 992px) {
+
+    main section:first-child h1 {
+        font-size: 32px;
+    }
+
+    .div1 {
+
+        width: 45%;
+        padding: 25px;
+        margin: 15px 1%;
+    }
+
+    .div2 {
+        padding: 30px;
+    }
+
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 768px) {
+
+    main section {
+        width: 90%;
+    }
+
+    main section:first-child {
+        padding: 25px 0;
+    }
+
+    main section:first-child h1 {
+        font-size: 28px;
+    }
+
+    main section:first-child p {
+        font-size: 15px;
+    }
+
+    main section:nth-child(2) {
+        margin-top: 45px !important;
+    }
+
+    main section:nth-child(2) h3 {
+        font-size: 23px;
+    }
+
+    main section:nth-child(2) p {
+        font-size: 14px;
+    }
+
+    main section:nth-child(3) {
+        margin-top: 45px !important;
+    }
+
+    main section:nth-child(3) > h2 {
+        font-size: 27px;
+    }
+
+    .div1 {
+        display: block;
+        width: 100%;
+        max-width: 350px;
+        margin: 25px auto;
+        padding: 25px;
+    }
+
+    .chef {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+
+    .div2 {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 50px;
+        padding: 25px 15px;
+    }
+
+    .div2 h2 {
+        font-size: 22px;
+    }
+
+    .div3 {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .lien {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media screen and (max-width: 480px) {
+
+    main section:first-child h1 {
+        font-size: 24px;
+    }
+
+    main section:first-child p {
+        font-size: 14px;
+    }
+
+    main section:nth-child(2) h3 {
+        font-size: 20px;
+    }
+
+    main section:nth-child(3) > h2 {
+        font-size: 24px;
+    }
+
+    .div1 {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .chef {
+        width: 80px;
+        height: 80px;
+    }
+
+    .div2 {
+        padding: 20px 10px;
+    }
+
+    .div2 h2 {
+        font-size: 19px;
+    }
+
+    .lien {
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+
+
+    </style>
+</head>
+<body>
+<header class="main-header">
+
+    <div class="header-brand">
+        <img src="./images/logo.png" alt="logo_resto" class="header-logo">
+        <h1 class="header-title">Dar Zitouna</h1>
+    </div>
+
+    <nav class="header-nav">
+        <ul class="header-menu">
+
+            <li class="header-item">
+                <a href="index.html" class="header-link">Accueil</a>
+            </li>
+
+            <li class="header-item">
+                <a href="propos.html" class="header-link">À propos</a>
+            </li>
+
+            <li class="header-item header-dropdown">
+                <a href="service.html" class="header-link">Services</a>
+
+                <ul class="header-submenu">
+                    <li><a href="#1" class="header-sublink">Sur place</a></li>
+                    <li><a href="#2" class="header-sublink">À emporter</a></li>
+                    <li><a href="#3" class="header-sublink">Livraison à domicile</a></li>
+                    <li><a href="#4" class="header-sublink">Traiteur & événements</a></li>
+                    <li><a href="#5" class="header-sublink">Privatisation de salle</a></li>
+                    <li><a href="#6" class="header-sublink">Cartes cadeaux</a></li>
+                </ul>
+            </li>
+
+            <li class="header-item">
+                <a href="portfolio.html" class="header-link">Menu</a>
+            </li>
+
+            <li class="header-item">
+                <a href="Temoignages.html" class="header-link">Témoignages</a>
+            </li>
+
+            <li class="header-item">
+                <a href="blog.html" class="header-link">Blog</a>
+            </li>
+
+            <li class="header-item">
+                <a href="contact.html" class="header-link">Contact</a>
+            </li>
+
+        </ul>
+    </nav>
+
+</header>
+    <main>
+    <section>
+        <div>
+        <i>Notre histoire</i>
+        <h1>A propos de Dar Zitouna</h1>
+        <p>Une cuisine neé dans la maison familiale , des recettes transmises de génération, et l'envie de vous accueillir comme chez nous   </p>
+        </div>
+    </section>
+
+
+        <section style="margin-top:80px ;">
+        <div>
+            <h3>Une histoire de famille</h3>
+            <p>Tout a commencé dans la cuisine de notre grand-mère, où l'odeur du couscous du vendredi réunissait toute la famille autour de la même table. </p>
+
+            <p style="margin-top: 15px;">Aujourd'hui, nous perpétuons ce savoir-faire avec des produits frais, de saison et locaux, pour que chaque plat raconte une histoire.</p>
+
+        </div>
+
+        </section>
+        <section style="margin-top:80px ;">
+            <i style="text-align: center;">Les visage derriére vos plats</i>
+            <h2 style="text-align: center;">Notre equipe</h2>
+
+            <div class="div1">
+                <img src="./images/chef2.webp" alt="chef2" class="chef">
+                <p style="text-align: center;">Ali</p>
+                <p style=" color: #e59c35; text-align: center;">Chef cuisinier</p>
+                <p style="padding-top: 15px;">Pasionné de cuicine traditionelle depuit plus de 20ans.</p>
+            </div>
+                
+
+            <div class="div1">
+                <img src="./images/chef1.webp" alt="chef2"  class="chef">
+                <p style="text-align: center;">mohammed</p>
+                <p style=" color: #e59c35; text-align: center;">Maitre de salle</p>
+                <p style="padding-top: 15px;"   >Veille a ce chaque client se sente accueilli et choyé.</p>
+            </div>
+
+            <div class="div1">
+                <img src="./images/chef3.webp" alt="chef3" class="chef">
+                <p style="text-align: center;">Ahmed</p>
+                <p style=" color: #e59c35; text-align: center;">pattisiére</p>
+                <p style="padding-top: 15px;">Signe nos desserts maison, du markroud aux gateaux au miel.</p>
+            </div>
+
+    
+        </section>
+        <section class="div2">
+            <div >
+            <h2 style="font-weight: bold;">Envie de gouter a notre cuisine ?</h2>
+            <p style="font-size: 14px; margin-top: 10px;">Reservez votre table et venez vivre l'experience Dar Zitouna.</p>
+            </div>
+            <div class="div3">
+                <a href="contact.html" class="lien">Reserver une table</a>
+                <a href="portfolio.html" class="lien">Voir menu</a>
+            </div>
+
+
+        </section>
+
+</main>
+    
+
+
+
+
+
+
+
+
+
+
+
+    <footer>
+  <hr class="separator">
+  <p>&copy; 2026 Dar Zitouna — Tous droits réservés</p>
+</footer>
+    
+</body>
+</html>

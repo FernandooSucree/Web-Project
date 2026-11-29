@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+        <link rel="icon" type="image/png" href="./images/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temoignages</title>
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .div2{
+         background-color: #2A3527;
+         padding: 30px;
+         border-radius: 30px;
+         padding: 40px;
+         margin-top: 40px;
+         display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;}
+    .lien{
+        padding: 20px;
+        color: white;
+        border: 1px solid white;
+        border-radius: 30px;
+        transition: all 0.3s;
+       }
+      
+              .lien:hover{
+        background-color: #e59c35;
+        color: #2A3527;
+        border : none;
+       }
+       .lien:active{
+        opacity: 0.3;
+       }
+       i{
+        color: #e59c35;
+        font-size: 25px;
+       }
+
+        
+       h3{
+        font-size: 40px;
+       }
+       p,h3,h2{
+        color: white;
+       }
+
+
+
+
+        .card {
+            background-color: #293629;
+            border: 1px solid #3b4938;
+            border-radius: 14px;
+            color: white;
+            height: 100%;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .card-body {
+            padding: 13px;
+            position: relative;
+        }
+
+        .stars {
+            color: #e8a52c;
+            font-size: 11px;
+            margin-bottom: 10px;
+        }
+
+
+
+        .card-text {
+            font-size: 11px;
+            color: #d4dbd0;
+            line-height: 1.6;
+            min-height: 65px;
+        }
+
+        .client {
+            border-top: 1px solid #3c4939;
+            padding-top: 9px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .avatar {
+            width: 27px;
+            height: 27px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px;
+            font-weight: bold;
+            color: #263126;
+        }
+
+        .orange { background: #ed9d35; }
+        .green { background: #91b84f; }
+        .yellow { background: #e8d18a; }
+
+        .name {
+            font-size: 10px;
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .job {
+            font-size: 8px;
+            color: #aeb9a8;
+            margin: 2px 0 0;
+        }
+        .f{
+            font-size: 17px;
+
+        }
+
+
+    </style>
+</head>
+<body>
+          <header class="main-header">
+
+    <div class="header-brand">
+        <img src="./images/logo.png" alt="logo_resto" class="header-logo">
+        <h1 class="header-title">Dar Zitouna</h1>
+    </div>
+
+    <nav class="header-nav">
+        <ul class="header-menu">
+
+            <li class="header-item">
+                <a href="index.html" class="header-link">Accueil</a>
+            </li>
+
+            <li class="header-item">
+                <a href="propos.html" class="header-link">À propos</a>
+            </li>
+
+            <li class="header-item header-dropdown">
+                <a href="service.html" class="header-link">Services</a>
+
+                <ul class="header-submenu">
+                    <li><a href="#1" class="header-sublink">Sur place</a></li>
+                    <li><a href="#2" class="header-sublink">À emporter</a></li>
+                    <li><a href="#3" class="header-sublink">Livraison à domicile</a></li>
+                    <li><a href="#4" class="header-sublink">Traiteur & événements</a></li>
+                    <li><a href="#5" class="header-sublink">Privatisation de salle</a></li>
+                    <li><a href="#6" class="header-sublink">Cartes cadeaux</a></li>
+                </ul>
+            </li>
+
+            <li class="header-item">
+                <a href="portfolio.html" class="header-link">Menu</a>
+            </li>
+
+            <li class="header-item">
+                <a href="Temoignages.html" class="header-link">Témoignages</a>
+            </li>
+
+            <li class="header-item">
+                <a href="blog.html" class="header-link">Blog</a>
+            </li>
+
+            <li class="header-item">
+                <a href="contact.html" class="header-link">Contact</a>
+            </li>
+
+        </ul>
+    </nav>
+
+</header>
+
+                </section>
+
+            <section>
+                <i>Ce qu'ils disent de nous</i>
+                <h3>Témoignages</h3>
+                <p> Vos mots nous touchent : voici quelques retours de celles et ceux qui ont partageé un repas a Dar Zitouna.</p>
+
+
+            </section>
+            <section style="margin-top: 60px;">
+                <h2 style="text-align: center;">Ils nous font confiance</h2><br><br>
+                    <div class="container">
+    <div class="row g-3">
+
+        <!-- Carte 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <div class="card-body">
+
+
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                    <p class="card-text f">
+                        Un accueil chaleureux et des plats généreux.
+                        Le brisk est croustillant à souhait,
+                        je recommande !
+                    </p>
+
+                    <div class="client">
+                        <div class="avatar orange">MK</div>
+                        <div>
+                            <p class="name">Mehdi K.</p>
+                            <p class="job">Client, Tunis</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <div class="card-body">
+
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                    <p class="card-text f">
+                        Notre mariage était parfait grâce à leur buffet.
+                        Les invités en parlent encore aujourd'hui.
+                    </p>
+
+                    <div class="client">
+                        <div class="avatar green">AT</div>
+                        <div>
+                            <p class="name">Amel T.</p>
+                            <p class="job">Mariage, juin 2026</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <div class="card-body">
+
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                    <p class="card-text f">
+                        Livraison rapide et plats encore chauds.
+                        La méchouia est un délice, comme à la maison.
+                    </p>
+
+                    <div class="client">
+                        <div class="avatar orange">KL</div>
+                        <div>
+                            <p class="name">Karim L.</p>
+                            <p class="job">Commande à domicile</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <div class="card-body">
+
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;</div>
+
+                    <p class="card-text f">
+                        Pour le repas d'entreprise : service impeccable
+                        et 60 collègues ravis. Merci à toute l'équipe !
+                    </p>
+
+                    <div class="client">
+                        <div class="avatar yellow">IM</div>
+                        <div>
+                            <p class="name">Ines M.</p>
+                            <p class="job">Responsable RH</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <div class="card-body">
+
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;</div>
+
+                    <p class="card-text f">
+                        Le makroud au miel est le meilleur que j'ai goûté.
+                        Une adresse que je garde précieusement.
+                    </p>
+
+                    <div class="client">
+                        <div class="avatar orange">YH</div>
+                        <div>
+                            <p class="name">Youssef H.</p>
+                            <p class="job">Client fidèle</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Carte 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+            <div class="card">
+                <div class="card-body">
+
+                    <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+
+                    <p class="card-text f">
+                        Ambiance familiale, prix honnêtes et cuisine
+                        authentique. Rien à redire, on revient !
+                    </p>
+
+                    <div class="client">
+                        <div class="avatar green">RS</div>
+                        <div>
+                            <p class="name">Rim S.</p>
+                            <p class="job">Cliente, Tunis</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+            </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+            <section class="div2"  style="margin-bottom: 30px;">
+            <div >
+            <h2 style="font-weight: bold; color: white; ">Vous aussi, racontez-nous votre visite</h2>
+            <p style="font-size: 14px; margin-top: 10px; color: white;  font-weight: bold;">Votre avis nous aide a nous ameliorer et a faire devouvrir nos recettes.</p>
+            </div>
+            <div class="div3">
+                <a href="contact.html" class="lien">Laisser un avis</a>
+                <a href="portfolio.html" class="lien">voir le menu</a>
+            </div>
+            </section>
+    <footer>
+  <hr class="separator">
+  <p>&copy; 2026 Dar Zitouna — Tous droits réservés.</p>
+</footer>
+</body>
+</html>
